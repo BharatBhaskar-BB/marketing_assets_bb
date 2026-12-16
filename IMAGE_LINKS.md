@@ -12,6 +12,7 @@ Each link points to a fixed version of the image, so emails that have already go
 | App image | app.jpg | 1104×791, 123 KB | 552 | https://cdn.jsdelivr.net/gh/BharatBhaskar-BB/marketing_assets_bb@d314c04/asset/app.jpg |
 | BundleBox logo | bundlebox-logo.png | 440×108, 17 KB | 220 | https://cdn.jsdelivr.net/gh/BharatBhaskar-BB/marketing_assets_bb@d314c04/asset/bundlebox-logo.png |
 | AB logo | ab-logo.png | 300×76, 22 KB | 150 | https://cdn.jsdelivr.net/gh/BharatBhaskar-BB/marketing_assets_bb@d314c04/asset/ab-logo.png |
+| Stars divider strip | stars.png | 1200×80, 3 KB | 600 | https://cdn.jsdelivr.net/gh/BharatBhaskar-BB/marketing_assets_bb@c5684ee/asset/stars.png |
 
 "Set width to" is half the image's real width. Displaying it at that size keeps it sharp on high-resolution phone and laptop screens.
 
@@ -50,3 +51,7 @@ Always fill in `alt` with a short description. Many email apps block images unti
 **AB logo**
 
 <img src="https://cdn.jsdelivr.net/gh/BharatBhaskar-BB/marketing_assets_bb@d314c04/asset/ab-logo.png" width="150" alt="AB logo">
+
+**Stars divider strip**
+
+<img src="https://cdn.jsdelivr.net/gh/BharatBhaskar-BB/marketing_assets_bb@c5684ee/asset/stars.png" width="600" alt="Decorative stars divider">
